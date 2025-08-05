@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap'); 
+
+
+body {
+  cursor: url('ant.cur'), auto;
+  background-color: #f0f0f0;
+  font-family: 'Silkscreen', sans-serif;
+  font-weight: 200;
+  padding: 20px;
+  text-align: center;
+} 
+
+h1 {
+  color: rgb(142, 158, 158);
+  text-align: center;
+}
+
+
+
+.profile-photo {
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+.cursorpng-row  {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
